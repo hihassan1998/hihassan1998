@@ -33,12 +33,11 @@ Currently, I am building **anotherAI**, an AI-powered platform designed to strea
 
 *Note: Stats reflect public repository contributions. For total contribution history, refer to the contribution graph below.*
 
+<!-- Replace the 📊 GitHub Highlights section in your README with this: -->
+### 📊 GitHub Profile Metrics
+
 <p align="left">
-  <!-- Clean minimalist stats card -->
-  <img src="https://github-readme-stats.vercel.app/api?username=hihassan1998&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=22C55E&icon_color=22C55E&text_color=8B949E" alt="Hassan's GitHub Stats" height="180px" />
-  
-  <!-- Clean language card matching the dark theme -->
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hihassan1998&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=22C55E&text_color=8B949E" alt="Top Languages" height="180px" />
+  <img src="https://metrics.lecoq.io/hihassan1998?template=classic&base=header%2C%20activity%2C%20community%2C%20repositories-metadata&config.timezone=Europe%2FStockholm" alt="GitHub Metrics" width="100%" />
 </p>
 
 ---
