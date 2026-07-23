@@ -29,17 +29,12 @@ Currently, I am building **anotherAI**, an AI-powered platform designed to strea
 
 ---
 
-### 📊 GitHub Highlights
-
+### 📊 GitHub Activity Profile
 *Note: Stats reflect public repository contributions. For total contribution history, refer to the contribution graph below.*
-
-<!-- Replace the 📊 GitHub Highlights section in your README with this: -->
-### 📊 GitHub Profile Metrics
-
 <p align="left">
-  <img src="https://metrics.lecoq.io/hihassan1998?template=classic&base=header%2C%20activity%2C%20community%2C%20repositories-metadata&config.timezone=Europe%2FStockholm" alt="GitHub Metrics" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hihassan1998&theme=github_dark" alt="GitHub Profile Details" height="180px" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=hihassan1998&theme=github_dark" alt="Most Commits Language" height="180px" />
 </p>
-
 ---
 
 ### 🔗 Let's Connect
