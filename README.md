@@ -1,14 +1,17 @@
 # Hassan Hussain 👋
 
-**Founder & Full-Stack Developer at anotherAI**  
+**Founder & AI Full-Stack Developer at anotherAI**
+
 *Building AI-powered SaaS solutions & scaling modern web applications.*
+
+***Part-time: DevOps Engineer at Visar Systems AB***
 
 📍 Luleå, Sweden | 🌐 [hihassan1998.github.io](https://hihassan1998.github.io)
 
 ---
 
 ### 💼 Professional Overview
-I am a solution-oriented developer with a degree in Web Programming from Blekinge Institute of Technology. I specialize in designing and shipping scalable SaaS products, from React/Next.js frontends to cloud-native backends and AI integrations. 
+I am a solution-oriented developer with a degree in Web Programming from Blekinge Institute of Technology. Certifications from IBM and also have studied at Luleå Technical University. I specialize in designing and shipping scalable SaaS products, from React/Next.js frontends to cloud-native backends and AI integrations. 
 
 Currently, I am building **anotherAI**, an AI-powered platform designed to streamline operations and client intake workflows.
 
